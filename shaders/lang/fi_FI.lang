@@ -1,10 +1,10 @@
 §c⚠ LUE KUVAUS§r
 §c⚠ PALJON NÄKYVÄÄ METELIÄ§r
 §a⚠ VAIKUTUS SUORITUSKYKYYN:§r
-§cⓘ IRIS REQUIRED§r
+§cⓘ IRIS VAADITAAN§r
 §bⓘ Mikä tämä on?§r
 §c⚠⚠⚠§r
-§cOFF§r
+§cPOIS§r
 
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
 screen.Sun_and_Moon_Colors = Auringon/Kuun Värit
@@ -37,7 +37,7 @@ screen.Sun_and_Moon_Colors = Auringon/Kuun Värit
     option.sunPathRotation.comment = §bⓘ Mikä tämä on?§r Säädä auringon tai kuun kulmaa.
     option.sun_illuminance.comment = §bⓘ Mikä tämä on?§r Säädä auringon kirkkautta.
     option.moon_illuminance.comment = §bⓘ Mikä tämä on?§r Säädä kuun kirkkautta
-    option.MOONPHASE_BASED_MOONLIGHT.comment = §bⓘ Mikä tämä on?§r Kuun valaistus on erilainen joka yö. Tämä asetus säätää kuunvalon kirkkautta kuun hohdon perusteella. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r mitätön
+    option.MOONPHASE_BASED_MOONLIGHT.comment = §bⓘ Mikä tämä on?§r Kuun valaistus on erilainen joka yö. Tämä asetus säätää kuunvalon kirkkautta kuun hohteen perusteella. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r nearly nothing
 
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
 screen.Direct_Light = Suora Valo
@@ -57,7 +57,7 @@ screen.Direct_Light = Suora Valo
         value.shadowMapResolution.4096 = 4096 Pikseliä §c⚠⚠⚠§r
         value.shadowMapResolution.8192 = 8192 Pikseliä §c⚠⚠⚠§r
 
-    option.shadowDistance = Varjokartan Etäisyys
+    option.shadowDistance = Varjokartan kantama
         value.shadowDistance.32.0 = 2 Lohkoa
         value.shadowDistance.48.0 = 3 Lohkoa
         value.shadowDistance.64.0 = 4 Lohkoa
@@ -89,30 +89,30 @@ screen.Direct_Light = Suora Valo
         value.shadowDistance.4096.0 = 256 Lohkoa §c⚠⚠⚠§r
         value.shadowDistance.8192.0 = 512 Lohkoa §c⚠⚠⚠§r
 
-    option.ENTITY_SHADOW_AMOUNT = Kohteiden Varjokartan Etäisyys
+    option.ENTITY_SHADOW_AMOUNT = Kohteiden Varjokartan kantama
         value.ENTITY_SHADOW_AMOUNT.0 = §cPOIS§r §bⓘ sisältää kaikki kohteet§r
-        value.ENTITY_SHADOW_AMOUNT.1 = 1% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.2 = 2% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.3 = 3% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.4 = 4% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.5 = 5% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.6 = 10% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.7 = 20% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.8 = 30% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.9 = 40% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.10 = 50% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.11 = 60% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.12 = 70% of Varjokartan Etäisyys §bⓘ vain olennoiller
-        value.ENTITY_SHADOW_AMOUNT.13 = 80% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.14 = 90% of Varjokartan Etäisyys §bⓘ vain olennoille§r
-        value.ENTITY_SHADOW_AMOUNT.15 = 100% of Varjokartan Etäisyys §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.1 = 1% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.2 = 2% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.3 = 3% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.4 = 4% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.5 = 5% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.6 = 10% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.7 = 20% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.8 = 30% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.9 = 40% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.10 = 50% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.11 = 60% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.12 = 70% of Varjokartan kantama §bⓘ vain olennoiller
+        value.ENTITY_SHADOW_AMOUNT.13 = 80% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.14 = 90% of Varjokartan kantama §bⓘ vain olennoille§r
+        value.ENTITY_SHADOW_AMOUNT.15 = 100% of Varjokartan kantama §bⓘ vain olennoille§r
 
     screen.Filtering = Varjokartan Suodatuksen Asetukset
         option.SHADOW_FILTER_SAMPLE_COUNT = Yksinkertaisen Varjokartan Näytteet
-        option.Min_Shadow_Filter_Radius = Varjojen Suodatuksen Minimietäisyys
+        option.Min_Shadow_Filter_Radius = Varjojen Suodatuksen Minimikantama
         option.Variable_Penumbra_Shadows = Muuttuva Puolivarjo
         option.VPS_Search_Samples = VPS-Suodattimen Näytteet
-        option.Max_Shadow_Filter_Radius = Varjojen Suodatuksen Maksimietäisyys
+        option.Max_Shadow_Filter_Radius = Varjojen Suodatuksen Maksimikantama
         option.Max_Filter_Depth = Auringon kokotekijä
 
     option.LIGHTLEAKFIX_MODE = "valovuodon korjauksen" tila
@@ -130,227 +130,227 @@ screen.Direct_Light = Suora Valo
     option.SHADOW_FILTER_SAMPLE_COUNT.comment = Yksinkertaisen varjosuodattimen laatu. Tämä suodatin pehmentää varjoja. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r vaihtelee pienestä kohtalaiseen; Tämän korottamisen pitäisi vähentää meteliä varjojen reunoilla.
     option.Min_Shadow_Filter_Radius.comment = Yksinkertaisen varjosuodattimen maksimipehmeys.
     option.Variable_Penumbra_Shadows.comment = Tämä efekti pehmentää varjoja enemmän ja enemmän, mitä kauempana varjon heittänyt kappale on. Tätä efektiä käytettään korkeampilaatuisten varjojen ja pinnalaisen sironnan luomiseen. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r vaihtelee matalasta hyvin korkeaan;
-    option.VPS_Search_Samples.comment = The quality of the variable penumbra shadow filter. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r vaihtelee matalasta hyvin korkeaan; Increasing this should reduce some noise in the sub-surface scattering and very soft shadows.
-    option.Max_Shadow_Filter_Radius.comment = The maximum softness the shadows can get when far away from what casted it.
-    option.Max_Filter_Depth.comment = Configure the size of the sun. If the sun is larger, shadows get softer closer to what casts them.
-    option.TRANSLUCENT_COLORED_SHADOWS.comment = §bⓘ Mikä tämä on?§r This effect allows translucent things like stained glass to color the sunlight as it passes through it. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r medium
-    option.RENDER_PLAYER_SHADOWS.comment = §bⓘ Mikä tämä on?§r Configure if the player contributes to the ShadowMap. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very very low
-    option.ENTITY_SHADOW_AMOUNT.comment = §bⓘ Mikä tämä on?§r Configure what fraction of the ShadowMap distance that mobs can contribute to the ShadowMap. Or disable the ShadowMap for ALL entities, for improved performance in scenes dense with entities. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r low to very high
+    option.VPS_Search_Samples.comment = The quality of the variable penumbra shadow filter. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r vaihtelee matalasta hyvin korkeaan; Tämän korottamisen pitäisi vähentää hyvin pehmeiden varjojen ja pinnanalaisen sironnan meteliä
+    option.Max_Shadow_Filter_Radius.comment = Suurinvarjon pehmeys, kun se on kaukana kappaleesta, joka heittää sen.
+    option.Max_Filter_Depth.comment = Säädä auringon kokoa. Jos aurinko on suurempi, varjot pehmenevät kun ne lähestyvät niitä heittäviä kappaleita.
+    option.TRANSLUCENT_COLORED_SHADOWS.comment = §bⓘ Mikä tämä on?§r Tämä efekti antaa värjätyn lasin kaltaisten läpikuultavien asioiden värittää auringonvalon kun se kulkee niiden läpi. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r kohtalainen
+    option.RENDER_PLAYER_SHADOWS.comment = §bⓘ Mikä tämä on?§r Configure if the player contributes to the ShadowMap. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r mitätön
+    option.ENTITY_SHADOW_AMOUNT.comment = §bⓘ Mikä tämä on?§r Säädä varjokartan etäisyyden murto-osa, jonka kantamalta kohteet voivat osallistua varjokarttaan. Tai poista varjokartta käytöstä kaikilta kohteilta parannettua suorituskykyä varten, kun kohteita on paljon. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r vaihtelee matalasta hyvin korkeaan
 
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.Ambient_light = Ambient Light
+screen.Ambient_light = Ympäristön Valo
 
-    screen.LPV = FloodFill Colored Lighting §cⓘ IRIS REQUIRED§r
-        option.LPV_ENABLED = FloodFill Colored Lighting
-        option.LPV_SIZE = FloodFill Render Distance
-            value.LPV_SIZE.6 = 4 chunks
-            value.LPV_SIZE.7 = 8 chunks
-            value.LPV_SIZE.8 = 16 chunks
-        option.LPV_SATURATION = Light Saturation
+    screen.LPV = FloodFill-Värivalaistus §cⓘ IRIS VAADITAAN§r
+        option.LPV_ENABLED = FloodFill-Värivalaistus
+        option.LPV_SIZE = Värivalaistuksen kantama
+            value.LPV_SIZE.6 = 4 lohkoa
+            value.LPV_SIZE.7 = 8 lohkoa
+            value.LPV_SIZE.8 = 16 lohkoa
+        option.LPV_SATURATION = Valon Värikylläisyys
             suffix.LPV_SATURATION=%
-        option.LPV_TINT_SATURATION = Glass Tint Saturation
+        option.LPV_TINT_SATURATION = Lasin Värjäyksen Värikylläisyys
             suffix.LPV_TINT_SATURATION=%
-        option.LPV_NORMAL_STRENGTH = Normal Strength
+        option.LPV_NORMAL_STRENGTH = Normaalien Vahvuus
             suffix.LPV_NORMAL_STRENGTH = %
-            value.LPV_NORMAL_STRENGTH.0 = §cOFF
-        option.LPV_ENTITY_LIGHTS = Entity Lights
-        option.LPV_REDSTONE_LIGHTS = Redstone Lights
-        option.LPV_COLORED_CANDLES = Colored Candles
-        option.LPV_NOSHADOW_HACK = Iris <= 1.7.0 Fix
-        option.LPV_VL_FOG_ILLUMINATION = Fog Light Propagation
-        option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS = Fog Light Propagation Brightness
+            value.LPV_NORMAL_STRENGTH.0 = §cPOIS
+        option.LPV_ENTITY_LIGHTS = Kohteiden Valot
+        option.LPV_REDSTONE_LIGHTS = Punakiven Valot
+        option.LPV_COLORED_CANDLES = Värilliset Kynttilät
+        option.LPV_NOSHADOW_HACK = Iris <= 1.7.0-korjaus
+        option.LPV_VL_FOG_ILLUMINATION = Sumun Värivalaistus
+        option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS = Sumun Värivalaistuksen Kirkkaus
             suffix.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS=%
-        option.VANILLA_LIGHTMAP_MASK = Vanilla Torch lightmap Mask
-        option.LPV_FRUSTUM_OFFSET = Shifting
+        option.VANILLA_LIGHTMAP_MASK = Soihdun Valokartan Vanilla-Maski
+        option.LPV_FRUSTUM_OFFSET = Siirto
             suffix.LPV_FRUSTUM_OFFSET=%
 
-    option.AO_in_sunlight = Apply AO to sunlight
-    option.AO_Strength = AO Multiplier
-    option.GI_Strength = GI Multiplier
-    option.LONG_RANGE_SSRT = Long Range Marching (SSRT)
-    option.UseQuarterResDepth = sample 1/4 resolution depth (SSRT)
-    option.SKY_CONTRIBUTION_IN_SSRT = High Quality Ambient Light (SSRT)
-    option.ambientOcclusionLevel = Vanilla AO Amount
-    option.MINIMUM_OUTDOOR_LIGHT = Minimum Light Brightness §bⓘ Outdoors§
-    option.MINIMUM_INDOOR_LIGHT = Minimum Light Brightness  §bⓘ Indoors§
-    option.indirect_effect = Indirect Lighting Mode
-        value.indirect_effect.VANILLA_AO = Vanilla AO
+    option.AO_in_sunlight = Käytä AO:ta Auringonvaloon
+    option.AO_Strength = AO:n Kerroin
+    option.GI_Strength = GI:n Kerroin
+    option.LONG_RANGE_SSRT = Pitkän Kantaman Säteenseuranta (SSRT)
+    option.UseQuarterResDepth = ota näytteitä neljäsosaresoluutiosyvyydestä (SSRT)
+    option.SKY_CONTRIBUTION_IN_SSRT = Korkealaatuinen Ympäristön Valaistus (SSRT)
+    option.ambientOcclusionLevel = Vanilla-AO:n määrä
+    option.MINIMUM_OUTDOOR_LIGHT = Valon Minimikirkkaus §bⓘ Ulkotiloissa§
+    option.MINIMUM_INDOOR_LIGHT = Minimum Light Brightness  §bⓘ Sisätiloissa§
+    option.indirect_effect = Epäsuoran Valaistuksen Tila
+        value.indirect_effect.VANILLA_AO = Vanilla-AO
             value.indirect_effect.SSAO_FILTERED = SSAO
-            value.indirect_effect.SSAO_HQ = HQ SSAO
+            value.indirect_effect.SSAO_HQ = Korkealaatuinen SSAO
             value.indirect_effect.GTAO = GTAO
-            value.indirect_effect.SSRT_AO = SSRT (AO only) §c⚠ PALJON NÄKYVÄÄ METELIÄ§r
+            value.indirect_effect.SSRT_AO = SSRT (vain AO) §c⚠ PALJON NÄKYVÄÄ METELIÄ§r
             value.indirect_effect.SSRT_AO_GI = SSRT (AO + GI) §c⚠ PALJON NÄKYVÄÄ METELIÄ§r
 
-    screen.INDIRECT_LIGHT_COLORS = Lighting Colors
-        option.ambient_brightness = Ambient Light Brightness
-        option.AmbientLight_R = ↑ Light Color R
-        option.AmbientLight_G = ↑ Light Color G
-        option.AmbientLight_B = ↑ Light Color B
+    screen.INDIRECT_LIGHT_COLORS = Valaistuksen Värit
+        option.ambient_brightness = Ympäristön Valon Kirkkaus
+        option.AmbientLight_R = ↑ Punaisen Valon Määrä
+        option.AmbientLight_G = ↑ Vihreän Valon Määrä
+        option.AmbientLight_B = ↑ Sinisen Valon Määrä
     
-        option.TORCH_AMOUNT = Block Light Brightness
-        option.TORCH_R = ↑ Light Color R
-        option.TORCH_G = ↑ Light Color G
-        option.TORCH_B = ↑ Light Color B
+        option.TORCH_AMOUNT = Kuution Valon Kirkkaus
+        option.TORCH_R = ↑ Punaisen Valon Määrä
+        option.TORCH_G = ↑ Vihreän Valon Määrä
+        option.TORCH_B = ↑ Sinisen Valon Määrä
 
-    option.HANDHELD_LIGHTSOURCE_MODE = Handheld Light Mode
+    option.HANDHELD_LIGHTSOURCE_MODE = Kannettavan Valon Tila
         value.HANDHELD_LIGHTSOURCE_MODE.0 = §cOFF
-        value.HANDHELD_LIGHTSOURCE_MODE.1 = Point Light §bⓘ From Lightsource Items§
-        value.HANDHELD_LIGHTSOURCE_MODE.2 = Flashlight §bⓘ From Lightsource Items§
-        value.HANDHELD_LIGHTSOURCE_MODE.3 = Flashlight §bⓘ Always on§r
+        value.HANDHELD_LIGHTSOURCE_MODE.1 = Pistevalo §bⓘ Valoa tuottavista tavaroista§
+        value.HANDHELD_LIGHTSOURCE_MODE.2 = Taskulappu §bⓘ Valoa tuottavista tavaroista§
+        value.HANDHELD_LIGHTSOURCE_MODE.3 = Taskulappu §bⓘ Aina päällä§r
 
-    screen.HANDHELD_LIGHTSOURCE_SETTINGS = Handheld Light Settings
+    screen.HANDHELD_LIGHTSOURCE_SETTINGS = Kannettavan Valon Asetukset
 
         option.HANDHELD_LIGHTSOURCE_RANGE = Handheld Light Range
-            value.HANDHELD_LIGHTSOURCE_RANGE.0 = Use Held Item's Light Level
-            value.HANDHELD_LIGHTSOURCE_RANGE.1 = 1 block
-            suffix.HANDHELD_LIGHTSOURCE_RANGE = §c§r blocks
+            value.HANDHELD_LIGHTSOURCE_RANGE.0 = Käytä Pidellyn Esineen Valotasoa
+            value.HANDHELD_LIGHTSOURCE_RANGE.1 = 1 kuutio
+            suffix.HANDHELD_LIGHTSOURCE_RANGE = §c§r kuutiota
 
-        option.HANDHELD_LIGHTSOURCE_BRIGHTNESS = Handheld Light brightness
-        option.HANDHELD_LIGHTSOURCE_RANGE = Handheld Light Range
-        option.HANDHELD_LIGHTSOURCE_SPECULAR = Reflections from Handheld Light
+        option.HANDHELD_LIGHTSOURCE_BRIGHTNESS = Kannettavan Valon Kirkkaus
+        option.HANDHELD_LIGHTSOURCE_RANGE = Kannettavan Valon Kantama
+        option.HANDHELD_LIGHTSOURCE_SPECULAR = Heijastukset Kannettavasta Valosta
         option.HANDHELD_LIGHTSOURCE_R = ↑ Light Color R
         option.HANDHELD_LIGHTSOURCE_G = ↑ Light Color G
         option.HANDHELD_LIGHTSOURCE_B = ↑ Light Color B
-        option.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS = Shadows from Handheld Light
-            value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.0 = §cOFF
-            value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.1 = ON §bⓘ First & Third Person§r
-            value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.2 = ON §bⓘ First Person only§r
+        option.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS = Varjot Kannettavasta Valosta
+            value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.0 = §cPOIS
+            value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.1 = ON §bⓘ Ensimmäinen Ja Kolmas Persoona§r
+            value.HANDHELD_LIGHTSOURCE_SSRT_SHADOWS.2 = ON §bⓘ Vain Ensimmäinen Persoona§r
 
-        option.FLASHLIGHT_BOUNCED_INDIRECT = (Flashlight) Bounced light §c⚠ CURRENTLY BROKEN§r
-        option.FLASHLIGHT_FOG_ILLUMINATION = (Flashlight) Fog illumination §c⚠ CURRENTLY BROKEN§r
-        option.FLASHLIGHT_BRIGHTNESS_MULT = (Flashlight) Brightness Multiplier
-        option.FLASHLIGHT_SIZE = (Flashlight) Flashlight Size
-        option.FLASHLIGHT_BRIGHTNESS_FALLOFF_MULT = (Flashlight) Range Falloff Multiplier
+        option.FLASHLIGHT_BOUNCED_INDIRECT = (Taskulamppu) Kimmonnut valo §c⚠ TÄLLÄ HETKELLÄ RIKKI§r
+        option.FLASHLIGHT_FOG_ILLUMINATION = (Taskulamppu) Sumun valaistus §c⚠ TÄLLÄ HETKELLÄ RIKKI§r
+        option.FLASHLIGHT_BRIGHTNESS_MULT = (Taskulamppu) Kirkkauskerroin
+        option.FLASHLIGHT_SIZE = (Taskulamppu) Taskulampun koko
+        option.FLASHLIGHT_BRIGHTNESS_FALLOFF_MULT = (Taskulamppu) Kantaman Hiipumiskerroin
 
-        option.HANDHELD_LIGHTSOURCE_FLICKER_MODE = Light Flickering Mode
-            value.HANDHELD_LIGHTSOURCE_FLICKER_MODE.0 = §cOFF
-            value.HANDHELD_LIGHTSOURCE_FLICKER_MODE.1 = Candle Flame
-            value.HANDHELD_LIGHTSOURCE_FLICKER_MODE.2 = Failing Flashlight
+        option.HANDHELD_LIGHTSOURCE_FLICKER_MODE = Valon Välkkymisen Tila
+            value.HANDHELD_LIGHTSOURCE_FLICKER_MODE.0 = §cPOIS
+            value.HANDHELD_LIGHTSOURCE_FLICKER_MODE.1 = Kynttilän Liekki
+            value.HANDHELD_LIGHTSOURCE_FLICKER_MODE.2 = Hajoava Taskulamppu
 
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
     
-    screen.Ambient_light.comment = Configure settings related to the lighting in shaded places
-    option.AO_Strength.comment = Configure the strength of the ambient occlusion created by SSAO, GTAO, and SSRT. §bⓘ Mikä tämä on?§r ambient occlusion is the small soft shadows in corners and such.
-    option.GI_Strength.comment = Configure the strength of the global illumination created by SSRT. §bⓘ Mikä tämä on?§r global illumination in this scenario specifically is the light bouncing off a surface and onto some other area.
-    option.LONG_RANGE_SSRT.comment = Toggle long range screen-space raytracing. this will allow SSRT lighting to travel ALOT farther within the scene from where it bounces/casts shadows. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very high
-    option.SKY_CONTRIBUTION_IN_SSRT.comment = Allow the SSRT to take the entire sky and fog into account to create high quality lighting for shaded areas. This may introduce more noise. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r medium
+    screen.Ambient_light.comment = Säädä varjoisien paikkojen valaistukseen liittyviä asetuksia
+    option.AO_Strength.comment = Säädä SSAO:n, GTAO:n ja SSRT:n luoman ympäristön okkluusion vahvuutta. §bⓘ Mikä tämä on?§r Ympäristön okkluusio tarkoittaa pieniä pehmeitä varjoja nurkissa ja ahtaissa raoissa.
+    option.GI_Strength.comment = Säädä SSRT:n luoman globaalin valaistuksen vahvuutta. §bⓘ Mikä tämä on?§r Globaali valaistus tarkoittaa tässä tapauksessa valon kimpomista pinnalta toiseen paikkaan.
+    option.LONG_RANGE_SSRT.comment = Kytke päälle pitkän kantaman näyttötilan säteenseuranta. Tämä sallii SSRT-valaistuksen kulkea PALJON pitemmälle sieltä missä se kimpoaa tai heitää varjoja. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin suuri
+    option.SKY_CONTRIBUTION_IN_SSRT.comment = Anna SSRT:n ottaa huomioon koko taivas ja sumu ja luoda korkealaatuista valaistusta varjoisiin paikkoihin. Tämä voi aiheuttaa lisää meteliä. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r kohtalainen
 
-    option.ambientOcclusionLevel.comment = Configure the strength of the ambient occlusion from vanilla minecraft. §bⓘ Mikä tämä on?§r This ambient occlusion is in minecraft even without shaders enabled.
-    option.ambient_brightness.comment = Configure the brightnes of lighting in shaded places
-    option.MIN_LIGHT_AMOUNT.comment = Configure the minimum amount of light that can be in shaded places.
-    option.indirect_effect.comment = Toggle different types of effects to make lighting in shaded places higher quality. §aVAIKUTUS SUORITUSKYKYYNS:§r. Vanilla AO: very low. SSAO: vaihtelee pienestä kohtalaiseen. HQ SSAO: medium. GTAO: medium to high. SSRT: high to very high - GI is slower
+    option.ambientOcclusionLevel.comment = Säädä vanilla-Minecraftin ympäristön okkluusion vahvuutta. §bⓘ Mikä tämä on?§r Tämä ympäristön ookkluusio on Minecraftissa myös ilman shadereita.
+    option.ambient_brightness.comment = Säädä varjoisien paikkojen valaistuksen kirkkautta
+    option.MIN_LIGHT_AMOUNT.comment = Säädä valon minimäärää varjoisissa paikoissa
+    option.indirect_effect.comment = Kytke päälle erilaisia efektejä jotka parantavat valaistuksen llaauta varjoissa paikoissa. §aVAIKUTUS SUORITUSKYKYYNS:§r. Vanilla-AO: hyvin matala. SSAO: vaihtelee pienestä kohtalaiseen. HQ SSAO: kohtalainen. GTAO: vaihtelee kohtalaisesta korkeaan. SSRT: vaihtelee korkeasta hyvin korkeaan - GI on hitaampi
 
-    screen.Ambient_Colors.comment = Configure the color of light in shaded areas.
-    screen.Torch_Colors.comment = Configure the color of light from torches or other placed lightsources.
+    screen.Ambient_Colors.comment = Säädä varjoisien paikkojen valon väriä.
+    screen.Torch_Colors.comment = Säädä soihtujen ja muiden valonlähteiden väriä.
 
-    option.LPV_SIZE.comment = Configures the size of the volume for colored lighting.
-    option.LPV_SATURATION.comment = Configures how intense the color is for colored lighting.
-    option.LPV_TINT_SATURATION.comment = Configures how intense the color is for colored lighting passing through translucent things like stained glass.
-    option.LPV_NORMAL_STRENGTH.comment = Configure the amount surface normals will affect lighting direction.
-    option.LPV_ENTITY_LIGHTS.comment = Allows entities to contribute to colored lighting.
-    option.LPV_REDSTONE_LIGHTS.comment = Allows redstone blocks to contribute to colored lighting.
-    option.LPV_COLORED_CANDLES.comment = Allows colored candles to emit matching colored lighting.
-    option.LPV_NOSHADOW_HACK.comment = Fix for Iris 1.7.0 and lower! Allows floodfill to work in Nether & End, but disables entity & dropped item lights.
-    option.LPV_VL_FOG_ILLUMINATION.comment = Allow the colored lighting to light up the air around it.
-    option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS.comment = Configure the brightness of lit up fog.
-    option.LPV_FRUSTUM_OFFSET.comment = Increases visible lighting range by shifting the lighting volume in the direction the camera is looking.
+    option.LPV_SIZE.comment = Säätää värivalaistuksen alueen kokoa.
+    option.LPV_SATURATION.comment = Säätää värivalaistuksen värin vahvuutta.
+    option.LPV_TINT_SATURATION.comment = Säätää värivalaistuksen värin vahvuutta, kun se kulkee värjätyn lasin kaltaisten läpikuultavien kappaleiden läpi.
+    option.LPV_NORMAL_STRENGTH.comment = Säädä kuinka paljon pintanormaalit vaikuttavat valon suuntaan.
+    option.LPV_ENTITY_LIGHTS.comment = Salli kohteiden tuottaa värivaloa.
+    option.LPV_REDSTONE_LIGHTS.comment = Salli punakivikuutioiden tuottaa värivaloa.
+    option.LPV_COLORED_CANDLES.comment = Salli värillisten kynttilöiden tuottaa väriä vastaavaa värivaloa.
+    option.LPV_NOSHADOW_HACK.comment = Korjaus Iriksen versiota 1.7.0 varten! Sallii floodfill-värivalaistuksen toimia hornassa ja ääressä, mutta poistaa käytöstä kohteien ja pudotettujen tavaroiden valot.
+    option.LPV_VL_FOG_ILLUMINATION.comment = Salli värivalon valaista ympäröivää sumua.
+    option.LPV_VL_FOG_ILLUMINATION_BRIGHTNESS.comment = Säädä valaistun sumun kirkkautta.
+    option.LPV_FRUSTUM_OFFSET.comment = Korottaa näkyvän valaiistuksen kantamaa siirtämällä valaistuksen aluetta kameran osoittamaan suuntaan.
 
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
-screen.Resource_Pack_Support = Materials / Resource Pack Support
-    profile.labPBR = §aUse LabPBR Materials: ✔
-    profile.built_in = §aUse Built-In Materials: ✔
+screen.Resource_Pack_Support = Materiaalien ja resurssipakettien Tuki
+    profile.labPBR = §aKäytä LabPBR-materiaaleja: ✔
+    profile.built_in = §aKäytä sisäänrakennettuja materiaaleja: ✔
 
-    screen.SPECULAR = Specular Reflections
-        option.DEFERRED_SPECULAR = Reflections on terrain
-        option.DEFERRED_SSR_QUALITY =^ Environment reflections
-            value.DEFERRED_SSR_QUALITY.0 =§cOFF
-            value.DEFERRED_SSR_QUALITY.1 = mirrored view mode
-            suffix.DEFERRED_SSR_QUALITY = §§ samples
-        option.DEFERRED_BACKGROUND_REFLECTION =^ Background reflections
-        option.DEFERRED_ROUGH_REFLECTION =^ Rough reflections §c⚠ CAN CAUSE VISUAL NOISE§r
-        option.FORWARD_SPECULAR = Reflections on water, glass
-        option.FORWARD_SSR_QUALITY =^ Environment reflections
-            value.FORWARD_SSR_QUALITY.0 =§cOFF
-            value.FORWARD_SSR_QUALITY.1 = mirrored view mode
-            suffix.FORWARD_SSR_QUALITY = §§ samples
-        option.FORWARD_BACKGROUND_REFLECTION =^ Background reflections
-        option.FORWARD_ROUGH_REFLECTION =^ Rough reflections §c⚠ CAN CAUSE VISUAL NOISE§r
-        option.SUN_SPECULAR_MULT = Sun/Moon reflection
-            value.SUN_SPECULAR_MULT.0 =§cOFF
-            value.SUN_SPECULAR_MULT.1 = ON
-            suffix.SUN_SPECULAR_MULT =x brighter
-        option.ROUGHNESS_TRESHOLD = Reflection visibilty threshold
-            value.ROUGHNESS_TRESHOLD.0.0 = no threshold
+    screen.SPECULAR = Peilimäiset heijastukset
+        option.DEFERRED_SPECULAR = Maaston heijastukset
+        option.DEFERRED_SSR_QUALITY =^ Ympäristön heijastukset
+            value.DEFERRED_SSR_QUALITY.0 =§cPOIS
+            value.DEFERRED_SSR_QUALITY.1 = peilinäkymätila
+            suffix.DEFERRED_SSR_QUALITY = §§ näytteet
+        option.DEFERRED_BACKGROUND_REFLECTION =^ Taustaheijastukset
+        option.DEFERRED_ROUGH_REFLECTION =^ Karkeat heijastukset §c⚠ VOI AIHEUTTAA VISUAALISTA METELIÄ§r
+        option.FORWARD_SPECULAR = Heijastukset vedesä ja lasissa
+        option.FORWARD_SSR_QUALITY =^ Ympäristön heijastukset
+            value.FORWARD_SSR_QUALITY.0 =§cPOIS
+            value.FORWARD_SSR_QUALITY.1 = peilinäkymätila
+            suffix.FORWARD_SSR_QUALITY = §§ näytteet
+        option.FORWARD_BACKGROUND_REFLECTION =^ Taustaheijastukset
+        option.FORWARD_ROUGH_REFLECTION =^ Karkeat heijastukset §c⚠ VOI AIHEUTTAA VISUAALISTA METELIÄ§r
+        option.SUN_SPECULAR_MULT = Auringon ja kuun heijastus
+            value.SUN_SPECULAR_MULT.0 =§cPOIS
+            value.SUN_SPECULAR_MULT.1 = PÄÄLLÄ
+            suffix.SUN_SPECULAR_MULT =x kirkkaampi
+        option.ROUGHNESS_TRESHOLD = Heijastuksen näkyvyyden raja-arvo
+            value.ROUGHNESS_TRESHOLD.0.0 = ei raja-arvoa
 
-    screen.Emissives = Emissives / Glowing Textures
-        option.Emissive_Brightness = Emission Multiplier
-        option.Emissive_Curve = Emission Curve
-        option.EMISSIVE_TYPE = Mode
-            value.EMISSIVE_TYPE.0 = §cOFF§r
-            value.EMISSIVE_TYPE.1 = Built-In only
-            value.EMISSIVE_TYPE.2 = Built-In + LabPBR Emission
-            value.EMISSIVE_TYPE.3 = LabPBR Emission only
+    screen.Emissives = Emissives / Hotavat Tekstuurit
+        option.Emissive_Brightness = Emissiokerroin
+        option.Emissive_Curve = Emissiokäyrä
+        option.EMISSIVE_TYPE = Tila
+            value.EMISSIVE_TYPE.0 = §cPOIS§r
+            value.EMISSIVE_TYPE.1 = Vain sisäänrakennettu
+            value.EMISSIVE_TYPE.2 = Sisäänrakennettu + LabPBR-Emissio
+            value.EMISSIVE_TYPE.3 = Vain LabPBR-Emissio
 
-    screen.Subsurface_Scattering = Sub-Surface Scattering
-        option.SSS_TYPE = Sub-Surface Scattering Mode
-            value.SSS_TYPE.0 = §cOFF§r
-            value.SSS_TYPE.1 = Built-In only
-            value.SSS_TYPE.2 = Built-In + LabPBR SSS
-            value.SSS_TYPE.3 = LabPBR SSS only
-        option.LabSSS_Curve = LabPBR SSS Curve
-        option.MISC_BLOCK_SSS = SSS for random blocks
-        option.MOB_SSS = SSS for mobs
-        option.DIRECT_SSS_DENSITY_MULT = SSS Density Multiplier
+    screen.Subsurface_Scattering = Pinnanalainen Sironta (SSS)
+        option.SSS_TYPE = Pinnanalaisen Sironnan Tila
+            value.SSS_TYPE.0 = §cPOIS§r
+            value.SSS_TYPE.1 = Vain sisäänrakennettu
+            value.SSS_TYPE.2 = Sisäänrakennettu + LabPBR-SSS
+            value.SSS_TYPE.3 = Vain LabPBR-SSS
+        option.LabSSS_Curve = LabPBR-SSS-Käyrä
+        option.MISC_BLOCK_SSS = SSS satunnaisille kuutioille
+        option.MOB_SSS = SSS olennoille
+        option.DIRECT_SSS_DENSITY_MULT = SSS:n Tiheyskerroin
             suffix.DIRECT_SSS_DENSITY_MULT =x
-        option.Ambient_SSS = Indirect Light SSS
-        option.ambientsss_brightness = Indirect Light SSS Brightness
+        option.Ambient_SSS = Epäsuoran Valon SSS
+        option.ambientsss_brightness = Epäsuoran Valon SSS:n Kirkkaus
             suffix.ambientsss_brightness =x
-        option.INDIRECT_SSS_ABSORBANCE_AMOUNT  = Indirect Light SSS Saturation Boost
+        option.INDIRECT_SSS_ABSORBANCE_AMOUNT  = Epäsuoran Valon SSS:n Värikylläisyyden Tehostus
             suffix.INDIRECT_SSS_ABSORBANCE_AMOUNT =%
-            value.INDIRECT_SSS_ABSORBANCE_AMOUNT.0 = §cOFF
-        option.DIRECT_SSS_BRIGHTNESS = Direct Light SSS Brightness
+            value.INDIRECT_SSS_ABSORBANCE_AMOUNT.0 = §cPOIS
+        option.DIRECT_SSS_BRIGHTNESS = Suoran Valon SSS:n Kirkkaus
             suffix.DIRECT_SSS_BRIGHTNESS =x
-        option.DIRECT_SSS_ABSORBANCE_AMOUNT = Direct Light SSS Saturation Boost
+        option.DIRECT_SSS_ABSORBANCE_AMOUNT = Suoran Valon SSS:n Värikylläisyyden Tehostus
             suffix.DIRECT_SSS_ABSORBANCE_AMOUNT =%
-            value.DIRECT_SSS_ABSORBANCE_AMOUNT.0 = §cOFF
-        option.DISTANT_SSS = Screen-Space Shadow SSS
-        option.SCREENSPACE_DIRECT_SSS_BLENDING = Screen-Space Shadow SSS Blending §bⓘ Only within the shadowMap
+            value.DIRECT_SSS_ABSORBANCE_AMOUNT.0 = §cPOIS
+        option.DISTANT_SSS = Näyttötilan Varjojen SSS
+        option.SCREENSPACE_DIRECT_SSS_BLENDING = Näyttötilan Varjojen SSS:n sekoitus §bⓘ Vain varjokartan sisällä
 
 
-    screen.POM = Parallax Occlusion Mapping / POM
-        option.POM = Parallax Occlusion Mapping / POM
-        option.MAX_ITERATIONS = Quality
-            suffix.MAX_ITERATIONS = §r Steps
+    screen.POM = Parallaksiokkluusiokartoitus / POM
+        option.POM = Parallaksiokkluusiokartoitus / POM
+        option.MAX_ITERATIONS = Laatu
+            suffix.MAX_ITERATIONS = §r Askeleet
         option.POM_DEPTH = Depth
-            suffix.POM_DEPTH = §r Centimeters
-            value.POM_DEPTH.1 = 1 Centimeter
-            value.POM_DEPTH.100 = 1 Meter
-        option.MAX_DIST = Maximum Distance
-            suffix.MAX_DIST = §r Meters
-        option.Adaptive_Step_length = Dynamic Quality
-        option.Horrible_slope_normals = Horrible Slope Normals
-        option.POM_OFFSET_SHADOW_BIAS = Self Shadowing Fix §bⓘ needs depthwrite POM§r §c⚠ can cause light leaks§r
-        option.DEPTH_WRITE_POM = Depth Write POM
+            suffix.POM_DEPTH = §r Senttimetriä
+            value.POM_DEPTH.1 = 1 Senttimetri
+            value.POM_DEPTH.100 = 1 Metri
+        option.MAX_DIST = Maksimietäisyys
+            suffix.MAX_DIST = §r Metriä
+        option.Adaptive_Step_length = Dynaaminen Laatu
+        option.Horrible_slope_normals = Kamalat Rinnenormaalit
+        option.POM_OFFSET_SHADOW_BIAS = Itsevarjostuksen Korjaus §bⓘ syvvyskirjoitus-POM vaaditaan§r §c⚠ voi aiheuttaa valon vuotoa§r
+        option.DEPTH_WRITE_POM = Syvvyskirjoitus-POM
 
-    option.LABEL_0 = §bⓘ "Reflections on terrain" must be enabled for wetness to work
+    option.LABEL_0 = §bⓘ "Maaston Heijastukset" tulee olla päällä märkyyden toimimiseksi
     value.LABEL_0.0 = §bⓘ§r
-    screen.WETNESS = Wetness / Puddles / Porosity
-        option.PUDDLE_MODE = Wetness During Rain
-            value.PUDDLE_MODE.0 = No Wetness
-            value.PUDDLE_MODE.1 = Puddles + Complete Wetness
-            value.PUDDLE_MODE.2 = Only Puddles
-            value.PUDDLE_MODE.3 = Only Complete Wetness
-        option.Puddle_Size = Puddle Size Multiplier
+    screen.WETNESS = Märkyys / Lätäköt / Huokoisuus
+        option.PUDDLE_MODE = Märkyys Sateen Aikana
+            value.PUDDLE_MODE.0 = Ei Märkyyttä
+            value.PUDDLE_MODE.1 = Lätäköt ja Täysi Märkyys
+            value.PUDDLE_MODE.2 = Vain Lätäköt
+            value.PUDDLE_MODE.3 = Vain Täysi Märkyys
+        option.Puddle_Size = Lätäkköjen Kokokerroin
 
-    option.MATERIAL_AO = Material Ambient Occlusion
-    option.NORMAL_MAP_MULT = Normal map multiplier
-    value.NORMAL_MAP_MULT.1.0 = Default 1.0 §aresourcepacks expect this value
-    suffix.NORMAL_MAP_MULT = §c ⚠ resourcepacks DO NOT expect this value
-    option.RESOURCEPACK_SKY = Resource Pack Sky
-        value.RESOURCEPACK_SKY.0 = Do not use
-        value.RESOURCEPACK_SKY.1 = Sky + Shader sun/moon
-        value.RESOURCEPACK_SKY.2 = Full sky
-        value.RESOURCEPACK_SKY.3 = Shader Sky + RP sun/moon
+    option.MATERIAL_AO = Materiaalien Ympäristön Okkluusio
+    option.NORMAL_MAP_MULT = Normaalikartan kerroin
+    value.NORMAL_MAP_MULT.1.0 = Oletus 1.0 §aresurssipaketit odottavat tätä arvoa
+    suffix.NORMAL_MAP_MULT = §c ⚠ resurssipaketit EIVÄT odota tätä arvoa
+    option.RESOURCEPACK_SKY = Resurssipaketin Taivas
+        value.RESOURCEPACK_SKY.0 = Älä käytä
+        value.RESOURCEPACK_SKY.1 = Taivas ja Shaderin Aurinko ja Kuu
+        value.RESOURCEPACK_SKY.2 = Täysi Taivas
+        value.RESOURCEPACK_SKY.3 = Shaderin Taivas ja Resurssipaketin Aurinko ja Kuu
 
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
 
@@ -731,7 +731,7 @@ screen.VOLUMETRICS = Volumetrics
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
 screen.ATMOSPHERICS = Atmospherics
     option.WIND_SYSTEM_MODE = Wind System
-        value.WIND_SYSTEM_MODE.-1 = §cOFF§r
+        value.WIND_SYSTEM_MODE.-1 = §cPOIS§r
         value.WIND_SYSTEM_MODE.0 = §bⓘ ON + Exclude Foliage
         value.WIND_SYSTEM_MODE.1 = §bⓘ ON
 
@@ -1166,8 +1166,8 @@ screen.World = World
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
 screen.MOD_SETTINGS = Supported Mods
 
-    screen.VOXY_SETTINGS = Voxy §cⓘ IRIS REQUIRED§r
-    screen.DISTANT_HORIZONS_SETTINGS = Distant Horizons §cⓘ IRIS REQUIRED§r
+    screen.VOXY_SETTINGS = Voxy §cⓘ IRIS VAADITAAN§r
+    screen.DISTANT_HORIZONS_SETTINGS = Distant Horizons §cⓘ IRIS VAADITAAN§r
     option.DH_OVERDRAW_PREVENTION = Overdraw prevention
     option.OVERDRAW_MAX_DISTANCE = Max distance for overdraw prevention 
         value.OVERDRAW_MAX_DISTANCE.0 = Unlimited
@@ -1194,7 +1194,7 @@ screen.MOD_SETTINGS = Supported Mods
 
     screen.PHYSICS_MOD_OCEAN = Physics Mod §c⚠ LUE KUVAUS§r
 
-    screen.COLORWHEEL_SETTINGS = Colorwheel Settings §cⓘ IRIS REQUIRED§r
+    screen.COLORWHEEL_SETTINGS = Colorwheel Settings §cⓘ IRIS VAADITAAN§r
 
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
 
