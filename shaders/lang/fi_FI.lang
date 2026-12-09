@@ -369,46 +369,46 @@ screen.Resource_Pack_Support = Materiaalien ja resurssipakettien Tuki
     option.FORWARD_ROUGH_REFLECTION.comment = Kytke päälle vedessä, lasissa ja muissa läpikuultavissa kappaleissa näkyvät karkeat heijastukset. §bⓘ Mikä tämä on?§r Kuinka "levinnyt" heijastus on pinnan sileyden perusteella, erittäin karkeat pinnat levittävät heijastusta paljon, ja sileät pinnat näyttävät peilimäisiltä §a⚠ VAIKUTUS SUORITUSKYKYYN:§r kohtalainen
 
     option.ROUGHNESS_TRESHOLD.comment = Säädä karkeuden raja-arvo, jonka jälkeen ympäristön ja taustan heijastukset lakkaavat näkymästä. §btämä ei vaikuta auringon ja kuun heijastuksiin§r. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r korkeat raja-arvot voivat parantaa suorituskykyä - matalat raja-arvot voivat huonontaa suorituskykyä
-    option.SUN_SPECULAR_MULT.comment = Kutke päälle tai kirkasta auringon ja kuun heijastuksia. §bThis remains visible even if both environment and background reflections are disabled§r. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
+    option.SUN_SPECULAR_MULT.comment = Kutke päälle tai kirkasta auringon ja kuun heijastuksia. §bThis remains visible even if both environment and background reflections are disabled§r. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
 
-    screen.Subsurface_Scattering.comment = §bⓘ Mikä tämä on?§r Sub-surface scattering is what happens when you put a bright light on your hand, and it starts to glow. The sun actually does the same thing to plants, cloth, skin, and other things.
-    option.SSS_TYPE.comment = Configure how the sub-surface scattering is applied to the world.  §bBuilt-In:§r The shader decides what gets it. §bLabPBR SSS:§r The resourcepack decides what gets it. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
-    option.MOB_SSS.comment = §bⓘ Mikä tämä on?§r Toggle sub-surface scattering for mobs. players are included. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
-    option.MISC_BLOCK_SSS.comment = §bⓘ Mikä tämä on?§r Toggle sub-surface scattering for random blocks it may not fit. this is for grass and sand mostly. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
-    option.Ambient_SSS.comment = §bⓘ Mikä tämä on?§r sub-surface scattering from light coming from the sky, instead of the sun. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very vaihtelee pienestä kohtalaiseen; if SSAO is enabled this costs very little, but costs more if SSAO is off
-    option.ambientsss_brightness.comment = §bⓘ Mikä tämä on?§r Configure the brightness of sub-surface scattering from the sky's light
-    option.DIRECT_SSS_DENSITY_MULT.comment = §bⓘ Mikä tämä on?§r Configure how deep the light can penetrate the blocks when scattering through them. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
-    option.SCREENSPACE_DIRECT_SSS_BLENDING.comment = §bⓘ Mikä tämä on?§r Configure how much the screen-space shadows can blend with the shadowMap within the SSS. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
-    option.DIRECT_SSS_ABSORBANCE_AMOUNT.comment = §bⓘ Mikä tämä on?§r Configure how colorful the lighting gets as the light penetrates deeper into the block. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
-    option.INDIRECT_SSS_ABSORBANCE_AMOUNT.comment = §bⓘ Mikä tämä on?§r Configure how colorful the lighting gets as the light penetrates deeper into the block. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
-    option.DIRECT_SSS_BRIGHTNESS.comment = §bⓘ Mikä tämä on?§r Configure the brightness of sub-surface scattering from the sun/moon's light.
+    screen.Subsurface_Scattering.comment = §bⓘ Mikä tämä on?§r Kun laitat valon kättäsi varten, se hohtaa. Tätä on pinnanalainen sironta. Aurinko tekee saman esimerkiksi kasveille, iholle, ja kankaalle.
+    option.SSS_TYPE.comment = Säädä miten pinnanlaista sirontaa käytetään maailmassa.  §bSisäänrakennettu:§r Shaderi päättää mikä saa sen. §bLabPBR-SSS:§r Resurssipaketti päättää mikä saa sen. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
+    option.MOB_SSS.comment = §bⓘ Mikä tämä on?§r Kytke päälle olentojen pinnanalainen sironta. Pelaajat luetaan mukaan.. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
+    option.MISC_BLOCK_SSS.comment = §bⓘ Mikä tämä on?§r Kytke päälle satunnaisten kuutioiden pinnanalainen sironta. Ei välttämättä sovi. Enimmäkseen ruoholle ja hiekalle. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
+    option.Ambient_SSS.comment = §bⓘ Mikä tämä on?§r Pinnanalainen sironta taivaalta tulevalle valolle auringon sijasta. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r vaihtelee hyvin pienestä kohtalaiseen; hyvin halpa jos SSAO on päällä, muulloin kalliimpi
+    option.ambientsss_brightness.comment = §bⓘ Mikä tämä on?§r Säädä taivaalta tulevan valon pinnanalaisen sironnan kirkkautta.
+    option.DIRECT_SSS_DENSITY_MULT.comment = §bⓘ Mikä tämä on?§r Säädä kuinka syvälle kuutioon valo uppoaa sirotessaan sen läpi. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
+    option.SCREENSPACE_DIRECT_SSS_BLENDING.comment = §bⓘ Mikä tämä on?§r Säädä kuinka paljon näyttötilan varjot sekoittuvat varjokarttaan SSS:n sisällä. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
+    option.DIRECT_SSS_ABSORBANCE_AMOUNT.comment = §bⓘ Mikä tämä on?§r Säädä kuinka värikäs valaistuksesta tulee valon upotessa syvemmälle kuutioon. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
+    option.INDIRECT_SSS_ABSORBANCE_AMOUNT.comment = §bⓘ Mikä tämä on?§r Säädä kuinka värikäs valaistuksesta tulee valon upotessa syvemmälle kuutioon. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
+    option.DIRECT_SSS_BRIGHTNESS.comment = §bⓘ Mikä tämä on?§r Säädä auringon ja kuun valosta syntyvän pinnanalaisen sironnan kirkkautta.
     
-    screen.Emissives.comment = §bⓘ Mikä tämä on?§r Emissiveness is just how much light something is letting off, or how much something is glowing.
-    option.Emissive_Brightness.comment = Configure how bright the texture emission should be.
-    option.EMISSIVE_TYPE.comment = Configure how texture emission is applied to the world.  §bBuilt-In:§r The shader decides what gets it. §bLabPBR SSS:§r The resourcepack decides what gets it. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
-    option.Emissive_Curve.comment = This determines how quickly the emissive texture reaches its brightest point. 1.0 is linear.
+    screen.Emissives.comment = §bⓘ Mikä tämä on?§r Emissiivisyys tarkoittaa sitä, kuinka paljon jokin kappale loistaa tai tuottaa valoa.
+    option.Emissive_Brightness.comment = Säädä kuinka kirkas tekstuurin loisteen tulisi olla.
+    option.EMISSIVE_TYPE.comment = Säädä miten tekstuurin emissiota käytetään maailmassa.  §bSisäänrakennettu:§r Shaderi päättää mikä saa sen. §bLabPBR SSS:§r Resurssipaketti päättää mikä saa sen. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
+    option.Emissive_Curve.comment = Tämä määrittää kuinka nopeasti emissiivinen tekstuuri saavuttaa maksimikirkkautensa. 1.0 on lineaarinen.
 
-    screen.POM.comment = Configure settings related to parallax occlusion mapping that uses information provided by a resourcepack.
-    option.POM.comment = §bⓘ Mikä tämä on?§r This effect attempts to create 3D geometry where there previously was none, by using a special image from a resourcepack. This effect basically only pushes inwards, so some artifacts can exist when looking at steep angles. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r medium to high
-    option.MAX_ITERATIONS.comment = Configure the quality of the parallax occlusion mapping effect. if you see individual layers when looking up close, inscreasing this makes more layers, so they will become harder to see. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r high
-    option.POM_DEPTH.comment = How deep the parallax occlusion mapping effect can go into a surface. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
-    option.MAX_DIST.comment = The maximum distance from the camera that the parallax occlusion mapping effect can render. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r high
-    option.Adaptive_Step_length.comment = This will increase visual quality without needing to increase the actual quality. This causes some artifacts if you look really close, or have a very busy heightmap with sharp varying heights. 
-    option.Horrible_slope_normals.comment = This is a poorly done implementation to give a surface to the sides of the parallax occlusion mapping. i do not recommend this. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r low
+    screen.POM.comment = Säädä resurssipaketin informaatiota käyttäviä parallaksiokkluusiokartoitukseen liittyviä asetuksia.
+    option.POM.comment = §bⓘ Mikä tämä on?§r Tämä efekti luo kolmiulotteista geometriaa käyttämällä erityistä kuvaa resurssipaketista. Tämä efekti työntyy vain sisäänpäin, joten artefakteja voi esiintyä kun tekstuuria katsotaan jurkistä kulmista. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r vaihtelee kohtalaisesta suureen
+    option.MAX_ITERATIONS.comment = Säädä parallaksiokkluusiokartoitusefektin laatua. Jos näet läheltä katsottuna erillisä kerroksia, tämän korottamien lisää kerrosten määrää tehden niistä vaikemapia nähdä. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r suuri
+    option.POM_DEPTH.comment = Kuinka syvälle pintaan parallaksiokkluusiokartoitusefekti voi työntyä. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
+    option.MAX_DIST.comment = Maksimietäisyys, jolta parallaksiokkluusiokartoitusefekti renderöidään. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r korkea
+    option.Adaptive_Step_length.comment = Tämä parantaa visuaalist laatua ilman että laatua tarvitsee oikeasti parantaa. Tämä aiheuttaa artefakteja läheltä katsottuna tai jos korkeuskartassa on paljon teräviä muotoja. 
+    option.Horrible_slope_normals.comment = Tämä on huono totetutus jonka on määrä luoda parallaksiokkluusiokartoituksen kylkiin pinnat. en suosittele tätä. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r matala
     
     option.DEPTH_WRITE_POM.comment = §bⓘ Mikä tämä on?§r By writing the results of POM into the depth buffers, all lighting effects that use the depth buffer will now properly interact with POM. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r medium
-    option.POM_OFFSET_SHADOW_BIAS.comment = §bⓘ Mikä tämä on?§r When "Depth Write POM" is enabled, the ShadowMap does not know POM is changing the surface depth, causing an ugly shadow cast from an invisible surface onto the deeper POM parts. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
+    option.POM_OFFSET_SHADOW_BIAS.comment = §bⓘ Mikä tämä on?§r When "Depth Write POM" is enabled, the ShadowMap does not know POM is changing the surface depth, causing an ugly shadow cast from an invisible surface onto the deeper POM parts. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
 
     screen.Porosity.comment = Configure settings related to wetness and puddles
     option.Porosity.comment = §bⓘ Mikä tämä on?§r Porosity is a description of how porous some material is, or essentially how much water can be held inside it. for examle, sponges are very porous; water is contained within and darkens it as a results. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r low
     option.Puddles.comment = Toggle puddles for when it rains. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r low
     option.Puddle_Size.comment = Configure the size of the puddles.
 
-    option.FAKE_REFRACTION_AMOUNT.comment = Configure the amount of distortion refraction will do. §bⓘ Mikä tämä on?§r you could think of refraction as light bending when going through water or glass, making the things viewed through them look stretched, squished, distorted. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
-    option.FAKE_DISPERSION_AMOUNT.comment = Configure the amount of dispersion within the refraction. §bⓘ Mikä tämä on?§r when refraction happens, the parts that get really distorted will get a "chromatic aberration", faking the look of a rainbow or light prism. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
-    option.REFRACTION_SMUDGE_AMOUNT.comment = Configure the amount of smudge within the refraction. §bⓘ Mikä tämä on?§r when refraction happens, the parts that get really distorted will get smudged. §cWill cause visaul noise within refraction. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
-    option.RESOURCEPACK_SKY.comment =§bⓘ Mikä tämä on?§r Toggle support for custom skybox images from a resourcepack/mod. Configure settings to use the whole resourcepack sky, or keep the shader's sun and moon. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
-    option.MATERIAL_AO.comment = Toggle the use of ambient occlusion based on what the resourcepack provides. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
+    option.FAKE_REFRACTION_AMOUNT.comment = Configure the amount of distortion refraction will do. §bⓘ Mikä tämä on?§r you could think of refraction as light bending when going through water or glass, making the things viewed through them look stretched, squished, distorted. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
+    option.FAKE_DISPERSION_AMOUNT.comment = Configure the amount of dispersion within the refraction. §bⓘ Mikä tämä on?§r when refraction happens, the parts that get really distorted will get a "chromatic aberration", faking the look of a rainbow or light prism. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
+    option.REFRACTION_SMUDGE_AMOUNT.comment = Configure the amount of smudge within the refraction. §bⓘ Mikä tämä on?§r when refraction happens, the parts that get really distorted will get smudged. §cWill cause visaul noise within refraction. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
+    option.RESOURCEPACK_SKY.comment =§bⓘ Mikä tämä on?§r Toggle support for custom skybox images from a resourcepack/mod. Configure settings to use the whole resourcepack sky, or keep the shader's sun and moon. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
+    option.MATERIAL_AO.comment = Toggle the use of ambient occlusion based on what the resourcepack provides. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
     option.SNELLS_WINDOW.comment = §bⓘ Mikä tämä on?§r this is the dark reflective circle you see when under-water. This is an approximation of a thing that happens in reality known as "total internal reflection". §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very very very small.
     
  ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
@@ -515,7 +515,7 @@ screen.Post_Processing = Post Processing
     option.COLOR_GRADING_ENABLED.comment = Enable color grading. The RGB sliders will not affect the brightness. This is applied after the tone curve
 
     option.TAA_MODE.comment = §bStandard:§r has the best antialiasing ability - uses more jitter offsets, but needs more frame history (set blend factor lower), it will flicker more and have more motion artifacts. §bResponsive:§r has the worst antialiasing ability - uses fewer jitter offsets, needs less frame history (set blend factor higher), so it can have fewer motion artifacts. §bTemporal Upscaling:§r Render the shader at a lower window resolution, and then scale it back up to fit the screen for better performance - has MANY artifacts.
-    option.MOTION_BLUR_AMOUNT.comment = §bⓘ Mikä tämä on?§r This effect makes the entire screen blur in whatever direction you move the camera, or wherever you move within the world. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
+    option.MOTION_BLUR_AMOUNT.comment = §bⓘ Mikä tämä on?§r This effect makes the entire screen blur in whatever direction you move the camera, or wherever you move within the world. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
     option.CHROMATIC_ABERRATION_AMOUNT.comment = §bⓘ Mikä tämä on?§r This effect makes the edges of the screen have a color shift of red and blue. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very very low
     option.VIGNETTE_AMOUNT.comment = §bⓘ Mikä tämä on?§r This effect makes the edges of the screen increasingly dark the closer to the edges it gets. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very very low
     option.FILM_GRAIN_AMOUNT.comment = §bⓘ Mikä tämä on?§r This adds a "graininess" or "static" to the screen. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very very low
@@ -713,7 +713,7 @@ screen.VOLUMETRICS = Volumetrics
     screen.Fog.comment = Configure settings related to the raymarched volumetric fog, or distance based fog.
     option.VL_RENDERING_RESOLUTION_SCALE.comment = §bⓘ Mikä tämä on?§r Configure what fraction of the screen resolution of the volumetric effects (clouds, fog) render at. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r high
     option.VL_SAMPLES.comment = Configure the quality of the volumetric fog. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r high
-    option.BLOOMY_FOG.comment = Configure the strength of bloom that is applied to fog. §bⓘ Mikä tämä on?§r This effect makes the fog look soft, it helps hide a little noise too. can cause some visible flickering on detailed edges. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
+    option.BLOOMY_FOG.comment = Configure the strength of bloom that is applied to fog. §bⓘ Mikä tämä on?§r This effect makes the fog look soft, it helps hide a little noise too. can cause some visible flickering on detailed edges. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
     option.Haze_amount.comment = Configure how dense the atmosphere around you is. §bⓘ Mikä tämä on?§r This is the blue haze you see in the distance.
     option.RainFog_amount.comment = Configure how dense the fog gets when it rains.
     option.BorderFog.comment = §bⓘ Mikä tämä on?§r Toggle a fog that attempts to hide the chunks loading in. But because the sky is all over the place, it is difficult to do well. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very very low
@@ -961,7 +961,7 @@ screen.ATMOSPHERICS = Atmospherics
     ption.CLOUD_SHADOW_AMOUNT.comment = §bⓘ Mikä tämä on?§r Configure the shadows that are casted from the clouds onto the ground and fog below them. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r vaihtelee pienestä kohtalaiseen
     ption.DAILY_WEATHER_PROFILE.comment = Toggle the weather that changes every day. §bⓘ Mikä tämä on?§r There are 10 weather profiles that the shader cycles through every day. You cannot change any cloud coverage settings when this is enabled. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r low
     ption.CHOOSE_RANDOM_WEATHER_PROFILE.comment = §bⓘ Mikä tämä on?§r Configure the shader to randomly choose the weather from one of the days below. When this is turned off, the shader will choose the day in order.
-    ption.Cloud_Speed.comment = §bⓘ Mikä tämä on?§r Configure how fast the clouds move as the day goes by. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
+    ption.Cloud_Speed.comment = §bⓘ Mikä tämä on?§r Configure how fast the clouds move as the day goes by. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
     ption.Rain_coverage.comment = Configure how much of the sky the clouds cover during rain.
 
     option.CloudLayer0.comment          = Toggle the layer of clouds that are small. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r medium
@@ -1110,7 +1110,7 @@ screen.Water = Water Settings
 
  ###################################################### ↑↑↑ THIS SUBMENU'S DESCRIPTIONS
 
-    option.Dirt_Amount.comment = §bⓘ Mikä tämä on?§r Control how much dirt is mixed inside the water. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
+    option.Dirt_Amount.comment = §bⓘ Mikä tämä on?§r Control how much dirt is mixed inside the water. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
     option.Dirt_Scatter_R.comment = §bⓘ Mikä tämä on?§r Think of this as how much color is "added" by the dirt.
     option.Dirt_Scatter_G.comment = §bⓘ Mikä tämä on?§r Think of this as how much color is "added" by the dirt.
     option.Dirt_Scatter_B.comment = §bⓘ Mikä tämä on?§r Think of this as how much color is "added" by the dirt.
@@ -1123,13 +1123,13 @@ screen.Water = Water Settings
     option.WATER_DEPTH_FREQUENCY_ALL_LIGHT.comment = §bⓘ Mikä tämä on?§r Configure how quickly water sucks light away over distance. High values = Light gets sucked away quickly, creating darker water with worse visibility. Low values = Light gets sucked away less, creating higher visibility as light can travel over distance freely.
     option.WATER_DEPTH_FREQUENCY_DIRECTLIGHT.comment = §bⓘ Mikä tämä on?§r Configure how quickly water sucks light away over distance. High values = Light gets sucked away quickly, creating darker water with worse visibility. Low values = Light gets sucked away less, creating higher visibility as light can travel over distance freely.
     option.WATER_DEPTH_FREQUENCY_INDIRECTLIGHT.comment = §bⓘ Mikä tämä on?§r Configure how quickly water sucks light away over distance. High values = Light gets sucked away quickly, creating darker water with worse visibility. Low values = Light gets sucked away less, creating higher visibility as light can travel over distance freely.
-    option.USE_WATER_BLOCK_TEXTURE.comment = §bⓘ Mikä tämä on?§r Enable the Vanilla water block texture within the water. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
-    option.PATCHY_WAVE_BLEND.comment =  §bⓘ Mikä tämä on?§r Adjust how the inner and outer patches blend and transition into the other. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
+    option.USE_WATER_BLOCK_TEXTURE.comment = §bⓘ Mikä tämä on?§r Enable the Vanilla water block texture within the water. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
+    option.PATCHY_WAVE_BLEND.comment =  §bⓘ Mikä tämä on?§r Adjust how the inner and outer patches blend and transition into the other. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
     option.WAVES_A_RADIUS.comment = §bⓘ Mikä tämä on?§r Configure how "busy" the waves are in the inner wave patches. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r basically none
     option.WAVES_B_RADIUS.comment = §bⓘ Mikä tämä on?§r Configure how "busy" the waves are in the outer wave patches. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r basically none
-    option.WATER_WAVE_SPEED.comment = §bⓘ Mikä tämä on?§r Configure how quickly the waves move. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
-    option.WATER_WAVE_STRENGTH.comment = §bⓘ Mikä tämä on?§r configure how strong the waves appear overall. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
-    option.MINIMUM_WATER_ABSORBANCE.comment = §bⓘ Mikä tämä on?§r This controls how "clear" the water is in shallow areas. AUTO allows water to be clear outdoors, but adjusts to be at a minimum value of 7 when indoors, to make it clearly visible. §dTHIS SETTING DOES NOT IMPACT UNDER-WATER VISUALS. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r none
+    option.WATER_WAVE_SPEED.comment = §bⓘ Mikä tämä on?§r Configure how quickly the waves move. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
+    option.WATER_WAVE_STRENGTH.comment = §bⓘ Mikä tämä on?§r configure how strong the waves appear overall. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
+    option.MINIMUM_WATER_ABSORBANCE.comment = §bⓘ Mikä tämä on?§r This controls how "clear" the water is in shallow areas. AUTO allows water to be clear outdoors, but adjusts to be at a minimum value of 7 when indoors, to make it clearly visible. §dTHIS SETTING DOES NOT IMPACT UNDER-WATER VISUALS. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r ei vaikutusta
     option.MINIMUM_UNDERWATER_FOG_BRIGHTNESS.comment = §bⓘ Mikä tämä on?§r configure the brightness of the under water fog that lingers in the background. mostly visible when the underwater fog is super dark.
 
 ###################################################### ↓↓↓ THIS SUBMENU'S LABELS
@@ -1158,7 +1158,7 @@ screen.World = World
     screen.World.comment = Configure settings for various things that happen in the world, from waving plants to water related settings.
     screen.Water.comment = Configure settings related to the water.
     screen.Waving_Stuff.comment = Configure settings related to waving things.
-    option.WAVY_PLANTS.comment = Toggle waving plants. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very low
+    option.WAVY_PLANTS.comment = Toggle waving plants. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r hyvin matala
     option.WAVY_STRENGTH.comment = Configure the amount the plants wave.
     option.WAVY_SPEED.comment = Configure the speed the plants wave.
     option.SKY_GROUND.comment = §bⓘ Mikä tämä on?§r This is the dark bottom half of the sky that WOULD be the ground, if minecraft had infinite render distance. §a⚠ VAIKUTUS SUORITUSKYKYYN:§r very very low. §cdisabling this is very slightly slower than having it on due to extra math.§r
